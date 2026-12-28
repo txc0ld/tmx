@@ -461,6 +461,56 @@ h4 {
 }
 
 /* =============================================
+   PRODUCT PREVIEW
+   ============================================= */
+.showcase {
+  padding-bottom: 0;
+}
+
+.showcase-frame {
+  position: relative;
+  border: var(--border-thick);
+  background: var(--black);
+  margin-right: 8px;
+  margin-bottom: 8px;
+  box-shadow: 8px 8px 0 var(--on-surface);
+}
+
+.showcase-link {
+  display: block;
+  line-height: 0;
+  border-bottom: 2px solid #333;
+}
+
+.showcase-link:focus-visible {
+  outline: 3px solid var(--primary-container);
+  outline-offset: -3px;
+}
+
+.showcase-img {
+  width: 100%;
+  height: auto;
+}
+
+.showcase-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-xs) var(--space-sm);
+  padding: 14px 16px;
+  font-size: 0.875rem;
+  color: #aaa;
+}
+
+.showcase-caption-label {
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: var(--primary-container);
+}
+
+/* =============================================
    FEATURES
    ============================================= */
 .features-grid {
