@@ -114,6 +114,48 @@
   </div>
 
   <!-- =========================================
+       PRODUCT PREVIEW
+       ========================================= -->
+  <section class="section showcase" id="preview">
+    <div class="section-header" data-reveal>
+      <span class="section-number">[00]</span>
+      <h2 class="section-title">THE_WORKSPACE</h2>
+      <div class="section-rule"></div>
+    </div>
+
+    <figure class="showcase-frame" data-reveal data-reveal-delay="1">
+      <div class="terminal-chrome">
+        <span class="terminal-title">TERMINALX://LIVE_SESSION</span>
+        <div class="terminal-dots">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <a class="showcase-link" href="workspace-screenshot.png" target="_blank" rel="noopener" aria-label="Open the full-resolution TerminalX workspace screenshot">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="/workspace-screenshot-1280.webp 1280w, /workspace-screenshot.webp 2560w"
+            sizes="(max-width: 1400px) 100vw, 1340px"
+          />
+          <img
+            class="showcase-img"
+            src="/workspace-screenshot.png"
+            width="2560"
+            height="1392"
+            loading="lazy"
+            decoding="async"
+            alt="TerminalX workspace on a dark canvas with tiles for Codex and Claude Code agents, a file tree, a PowerShell terminal, git log, MCP tasks, Docker containers, an SSH connection form, an embedded browser, a kanban board, and a Monaco editor."
+          />
+        </picture>
+      </a>
+      <figcaption class="showcase-caption">
+        <span class="showcase-caption-label">15 TILES. ONE CANVAS.</span>
+        <span>Codex and Claude Code run next to your terminal, git, Docker, SSH, browser, kanban, and editor tiles.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- =========================================
        FEATURES
        ========================================= -->
   <section class="section features" id="features">
